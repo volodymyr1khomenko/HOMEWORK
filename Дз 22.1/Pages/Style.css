@@ -1,0 +1,203 @@
+/* style.css — спільний для index.html, contact.html, gallery.html */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f5f5f5;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header.header {
+    text-align: center;
+    padding: 20px 0 30px;
+    border-bottom: 3px solid #000;
+}
+
+h1 {
+    color: #000;
+    font-size: 2.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #b22222;
+    font-size: 1.9rem;
+    margin: 35px 0 15px;
+    border-bottom: 2px solid #ff0000;
+    padding-bottom: 8px;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #ff0000;
+}
+
+/* Червоно-чорна тема Milan */
+.team-colors   { color: #ff0000; font-weight: bold; }
+.stadium       { color: #8b0000; font-weight: bold; }
+
+
+
+body.index-page .highlight {
+    background-color: #000;
+    color: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    margin: 20px 0;
+    border-left: 6px solid #ff0000;
+    font-style: italic;
+}
+
+body.index-page .intro {
+    font-size: 1.25rem;
+    margin-bottom: 25px;
+}
+
+.trophies {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    margin-top: 30px;
+}
+
+.trophy-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.trophy-list li {
+    margin: 14px 0;
+    padding-left: 28px;
+    position: relative;
+}
+
+.trophy-list li::before {
+    content: "⚽";
+    position: absolute;
+    left: 0;
+    color: #ff0000;
+    font-size: 1.3rem;
+}
+
+.profile-photo {
+    border-radius: 50%;
+    border: 5px solid #000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+
+
+body.contact-page .content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.address {
+    font-style: normal;
+    background: #fafafa;
+    padding: 20px;
+    border-left: 6px solid #000;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+.phone-link,
+.email-link,
+.external-link {
+    color: #ff0000;
+    font-weight: 600;
+}
+
+.phone-link:hover,
+.email-link:hover,
+.external-link:hover {
+    text-decoration: underline;
+    color: #c00;
+}
+
+.email-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.email-list li {
+    margin: 12px 0;
+    font-size: 1.05rem;
+}
+
+.note {
+    color: #555;
+    font-size: 0.95rem;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+
+
+body.gallery-page {
+    background: linear-gradient(to bottom, #000 0%, #1a1a1a 100%);
+    color: #eee;
+}
+
+body.gallery-page h1 {
+    color: #ff0000;
+    text-shadow: 0 2px 6px rgba(255,0,0,0.6);
+    margin-bottom: 30px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #222;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 25px rgba(255,0,0,0.4);
+}
+
+
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 25px 0;
+    border-top: 2px solid #333;
+    font-size: 1.1rem;
+}
+
+footer a {
+    margin: 0 18px;
+    font-weight: bold;
+}
